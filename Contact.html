@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+     <div class="main">
+    <div class="head">
+      <div class="nav">
+        <h1 style="color: rgb(57, 93, 100)">PORTFOLIO</h1>
+        <input type="checkbox" id="menu-toggle"/>
+      <label for ="menu-toggle" class="menu-icon">&#9776;</label>
+      <div class="menu">
+           
+        <a href="index.html">Home</a>
+        <a href="Skills.html">Skills</a>
+        <a href="Projects.html">Project</a>
+        
+        <a href="Contact.html">Contact</a>
+      </div>
+      </div>
+    <div class="footer">
+      <div class="contact_us">
+        <h1>Contact Me</h1>
+
+        <p>
+          If you’d like to work together or have any questions, feel free to
+          reach out!
+        </p>
+      </div>
+
+      <div class="contact_body">
+        <div class="Myinfo">
+          <p>Connect with me</p>
+          <a href="kalgutkardishu@gmail.com">Email: kalgutkardishu@gmail.com</a
+          ><br />
+          <a
+            href="https://www.linkedin.com/in/disha-kalgutkar-71255522b/"
+            target="_blank"
+            >LinkedIn :
+            https://www.linkedin.com/in/disha-kalgutkar-71255522b/</a
+          >
+          <br />
+          <a href="https://github.com/Disha-kal" target="_blank"
+            >GitHub : https://github.com/Disha-kal
+          </a>
+        </div>
+        <div class="forms">
+          <form  id="contactForm">
+            <label for="name">Your Name:</label><br />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+            /><br /><br />
+
+            <label for="email">Your Email:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+            /><br />
+
+            <label for="message">Message :</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message"
+            ></textarea
+            ><br />
+
+            <button type="submit">Send Message</button>
+          </form>
+          <p id="successMsg" style="color:green; display:none;">Message sent successfully!</p>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="Contact.js"></script>
+<script>
+  (function(){
+    emailjs.init({
+      publicKey: "6M9BZ9lCc0g1NYv3L"   // ✅ use public key, not old user ID
+    });
+  })();
+</script>
+
+  </body>
+</html>
